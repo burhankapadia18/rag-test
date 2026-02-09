@@ -1,0 +1,4 @@
+weaviate-client==4.19.2
+weaviate-agents==1.2.0
+fastapi
+uvicorn
